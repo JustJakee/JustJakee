@@ -2,9 +2,9 @@
 
 ## Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30" alt="Waving hand" />
 
-I'm a full stack software engineer. By day I build admin tools for security systems, and before that I spent nearly four years working on patient scheduling software in healthcare.
+I'm a full stack software engineer and tech lead. I lead a new team that builds software for security systems and works directly on resolving customer issues. Before that, I spent nearly four years working on patient scheduling software in healthcare.
 
-On the side I design and build websites for small businesses. I like projects that pull in my other hobbies too, mostly graphic design and gaming.
+On the side I design and build apps, websites and tools, including sites for small businesses. I like projects that pull in my other hobbies too, mostly graphic design and gaming.
 
 **[Portfolio](https://www.jbertish.com/jake-bertish)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/jake-bertish/)**
 
