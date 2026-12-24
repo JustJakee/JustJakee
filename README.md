@@ -1,5 +1,7 @@
 <a href="https://www.jbertish.com/jake-bertish"><img src="./assets/header.svg" width="100%" alt="Jake Bertish, software engineer in Kansas City" /></a>
 
+## Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30" alt="Waving hand" />
+
 I'm a full stack software engineer. By day I build admin tools for security systems, and before that I spent nearly four years working on patient scheduling software in healthcare.
 
 On the side I design and build websites for small businesses. I like projects that pull in my other hobbies too, mostly graphic design and gaming.
@@ -16,7 +18,7 @@ On the side I design and build websites for small businesses. I like projects th
 | **[Bowl Games](https://github.com/JustJakee/bowl-games)** | Tracks who is winning a college bowl game pick'em | JavaScript |
 | **[Volleyball Stat Extension](https://github.com/JustJakee/VolleyballStatExtension)** | Chrome extension that helps a volleyball coach enter player stats faster | JavaScript |
 
-## Tools I use
+## 🧰 Languages and Tools
 
 <p>
   <img src="./assets/stack/typescript.svg" width="52" alt="TypeScript" title="TypeScript" />
@@ -27,6 +29,17 @@ On the side I design and build websites for small businesses. I like projects th
   <img src="./assets/stack/java.svg" width="52" alt="Java" title="Java" />
   <img src="./assets/stack/python.svg" width="52" alt="Python" title="Python" />
   <img src="./assets/stack/git.svg" width="52" alt="Git" title="Git" />
+  <img src="./assets/stack/html.svg" width="52" alt="HTML" title="HTML" />
+  <img src="./assets/stack/css.svg" width="52" alt="CSS" title="CSS" />
+  <img src="./assets/stack/cpp.svg" width="52" alt="C++" title="C++" />
+  <img src="./assets/stack/linux.svg" width="52" alt="Linux" title="Linux" />
+</p>
+
+## 📊 Stats
+
+<p>
+  <img src="./assets/stats.svg" width="410" alt="Contributions, streaks and stars over the past year" />
+  <img src="./assets/languages.svg" width="410" alt="Top languages in my public repos" />
 </p>
 
 ## Published research
