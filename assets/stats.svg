@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" role="img" aria-label="My GitHub activity">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset="1" stop-color="#0b2530"/></linearGradient></defs>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #c9d6de; font-size: 14px }
+.title { fill: #fff; font-size: 17px; font-weight: 600 }
+.number { fill: #39aea9; font-size: 32px; font-weight: 700 }
+</style>
+<rect x=".5" y=".5" width="439" height="219" rx="14" fill="url(#bg)" stroke="#24344a"/>
+<text class="title" x="24" y="38">My GitHub activity</text>
+<text class="number" x="24" y="88">503</text><text x="24" y="111">Contributions, past year</text>
+<text class="number" x="230" y="88">16</text><text x="230" y="111">Stars earned</text>
+<text class="number" x="24" y="166">13 days</text><text x="24" y="189">Current streak</text>
+<text class="number" x="230" y="166">13 days</text><text x="230" y="189">Longest streak, past year</text>
+</svg>
